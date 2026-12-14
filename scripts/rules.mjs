@@ -42,7 +42,7 @@ export function studyTime(slots) {
 /** cleric: the system's cleric class (its experience table is used). */
 export function classDef(dismissing = () => false, cleric = null) {
   return {
-    label: "Cloistered Cleric (Dragon #68)", source: "Dragon #68", src: "Dragon #68", as: "cleric",
+    label: "Cloistered Cleric", source: "Dragon #68", src: "Dragon #68", as: "cleric",
     hitDie: 4, firstDice: 1, maxHD: 8, afterHP: 1, matrix: "magicuser", save: "cleric",
     fighterCon: false, nonProf: -3, maxLevel: MAX_LEVEL,
     // turns undead only while dismiss undead lasts, four levels lower

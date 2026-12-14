@@ -1,4 +1,4 @@
-# Cloistered Cleric (Dragon #68) for 1e FRPG, v0.2.0
+# Cloistered Cleric (Dragon #68) for 1e FRPG, v0.2.1
 
 An optional class module for the 1e FRPG system for Foundry VTT (system 0.36.0 or later). It adds the cloistered cleric: a scholarly cleric who lives apart from the world in an abbey or monastery, with its own spell list, sage knowledge and no power over undead. The article makes them non-player characters only. Turn the module on or off in Manage Modules.
 

@@ -2,7 +2,7 @@
   "id": "frpg1e-cloistered",
   "title": "Cloistered Cleric (Dragon #68) for 1e FRPG",
   "description": "An optional non-player cleric class for 1e FRPG, based on Lenard Lakofka's \"The cloistered cleric\" (Leomund's Tiny Hut, Dragon #68, December 1982): the cloistered cleric's levels, hit dice, saving throws and own spell list with the article's new spells, sage ability and dismiss undead, plus the article's brothers, sisters and deacons. Rules restated in plain words. Adds a Cloistered tab and compendia. Turn it on or off in Manage Modules.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -33,5 +33,5 @@
   "library": false,
   "url": "https://github.com/gmjeremynow/frpg1e-cloistered",
   "manifest": "https://github.com/gmjeremynow/frpg1e-cloistered/releases/latest/download/module.json",
-  "download": "https://github.com/gmjeremynow/frpg1e-cloistered/releases/download/v0.2.0/frpg1e-cloistered.zip"
+  "download": "https://github.com/gmjeremynow/frpg1e-cloistered/releases/download/v0.2.1/frpg1e-cloistered.zip"
 }
